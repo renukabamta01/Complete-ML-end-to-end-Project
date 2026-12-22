@@ -1,4 +1,8 @@
 streamlit
 pandas
+numpy
+scikit-learn
+imbalanced-learn
+xgboost
 joblib
 scikit-learn==1.7.2
