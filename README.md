@@ -178,6 +178,7 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
+**Live Application :- https://complete-ml-end-to-end-project-mmdcrdd9sb2ogkj8vvfqcy.streamlit.app/
 
 ## Conclusion
 
